@@ -1,0 +1,4 @@
+/.idea
+day01/node_modules/
+day01/dist/
+/day01/src/input.txt
